@@ -1,0 +1,5 @@
+{
+  "name": "Salud al Instante",
+  "description": "A responsive web application for the healthcare sector to manage appointments, visualize health data, and gain insights into service demand. It features a user-friendly interface for patients and a comprehensive dashboard for health managers with data analysis capabilities powered by Gemini.",
+  "requestFramePermissions": []
+}
